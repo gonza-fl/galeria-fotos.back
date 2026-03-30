@@ -1,0 +1,19 @@
+import 'dotenv/config'
+
+const {
+  PORT,
+  CLOUDINARY_API_KEY,
+  CLOUDINARY_SECRET,
+  CLOUDINARY_CLOUD_NAME,
+  FRONTEND_URL,
+} = process.env
+
+const port = PORT || 3000
+
+export {
+  port as PORT,
+  CLOUDINARY_API_KEY,
+  CLOUDINARY_SECRET,
+  CLOUDINARY_CLOUD_NAME,
+  FRONTEND_URL,
+}
